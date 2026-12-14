@@ -3148,6 +3148,7 @@ class Schemata
             "husnr" => ["husnr", false, "varchar"],
             "postnr" => ["postnr", false, "int"],
             "adr_id" => ["adr_id", false, "uuid"],
+            "beliggenhedskommune" => ["belig_kom", false, "int"],
 
             "link" => ["link", false, "varchar"],
             "link1" => ["link1", false, "varchar"],
