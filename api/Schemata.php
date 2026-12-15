@@ -720,7 +720,7 @@ class Schemata
             "beliggenhedskommune" => ["belig_kom", false, "int"],
 
             "privatvej" => ["privatvej", true, "bool"],
-            "asfalteret" => ["asfalteret", true, "bool"],
+            "ikke_asfalteret" => ["ikke_asfal", true, "bool"],
             "ensrettet" => ["ensrettet", true, "bool"],
 
             "geometri" => ["the_geom", true, "geometry", self::MULTILINESTRING],
